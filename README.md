@@ -195,7 +195,7 @@ HomeFinder aims to:
 
 **Etiene Niyomugabo**
 
-Student | Full-Stack Developer | Tech Enthusiast | AI Developer |
+Full-Stack Developer | Tech Enthusiast | AI Developer |
 
 GitHub: [@niyomugaboetiene](https://github.com/niyomugaboetiene)
 
